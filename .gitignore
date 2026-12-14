@@ -221,3 +221,45 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# ==============================
+# Energy Guard - Dataset
+# ==============================
+
+# Ignore raw and processed datasets
+data/raw/*
+data/processed/*
+
+# Keep folder structure using placeholder files
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# ==============================
+# Machine Learning Models
+# ==============================
+
+models/*
+!models/.gitkeep
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+
+.ipynb_checkpoints/
+
+# ==============================
+# Environment and secrets
+# ==============================
+
+.env
+.env.*
+
+# ==============================
+# Temporary files
+# ==============================
+
+*.log
+.DS_Store
+Thumbs.db
+
